@@ -1,0 +1,17 @@
+{
+  "name": "Pro eFootball",
+  "short_name": "Pro eFootball",
+  "description": "Weekly updates, monthly rankings and community.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#101512",
+  "theme_color": "#101512",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
